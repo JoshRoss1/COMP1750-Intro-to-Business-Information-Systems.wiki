@@ -52,6 +52,11 @@ exponentially.
 ## What is MIS?
 
 ## What is an Information System? What are the five components of an IS? Use examples.
+* **Hardware**: Keyboard, Mouse, Monitor, Printer etc.   
+* **Software**: Excel, Word, Access, Operating Systems.  
+* **Data**  
+* **Procedures**: Instructions users follow to interact with the IS.  
+* **People**: Users of the IS.  
 
 ## How do Information Systems differ from Information Technology
 
